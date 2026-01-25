@@ -38,6 +38,8 @@ This project simulates intelligent conversation using keyword-based responses wi
 - Weather (demo response)
 - Name questions
 - Default conversational replies
+<img width="1919" height="905" alt="image" src="https://github.com/user-attachments/assets/a818cb8e-fce7-4c06-9f95-876e59c12cd3" />
+
 # ▶️ How to Run
 1. Download or clone the repository
 2. Open index.html in any modern browser
